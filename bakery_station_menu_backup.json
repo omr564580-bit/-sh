@@ -1,0 +1,591 @@
+[
+  {
+    "id": 1,
+    "name": "عصير مانجا",
+    "category": "عصائر",
+    "price": 45,
+    "image": "https://images.unsplash.com/photo-1546173159-315724a31696?w=600&auto=format&fit=crop&q=80",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 2,
+    "name": "عصير فراولة",
+    "category": "عصائر",
+    "price": 40,
+    "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=600&auto=format&fit=crop&q=80",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 3,
+    "name": "عصير جوافة",
+    "category": "عصائر",
+    "price": 40,
+    "image": "https://images.pexels.com/photos/2134037/pexels-photo-2134037.jpeg?auto=compress&cs=tinysrgb&w=600⁠",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 4,
+    "category": "عصائر",
+    "name": "عصير برتقال",
+    "price": 40,
+    "image": "https://images.unsplash.com/photo-1546173159-315724a31696?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 5,
+    "name": "عصير ليمون",
+    "category": "عصائر",
+    "price": 30,
+    "image": "https://api.allonaya.ma/assets/files/Media/ytSdNKFrYkJneb2F8/image/jus-de-citron.jpg",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 6,
+    "name": "عصير ليمون نعناع",
+    "category": "عصائر",
+    "price": 35,
+    "image": "https://images.pexels.com/photos/4021974/pexels-photo-4021974.jpeg?auto=compress&cs=tinysrgb&w=600",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 7,
+    "name": "عصير موز باللبن",
+    "category": "عصائر",
+    "price": 40,
+    "image": "https://media.gemini.media/img/original/2020/4/21/2020_4_21_17_41_56_832.jpg",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 8,
+    "name": "مياه معدنية",
+    "category": "مشروبات باردة",
+    "price": 10,
+    "image": "https://st2.depositphotos.com/2577341/9786/i/450/depositphotos_97868678-stock-photo-cold-water-bottle-in-ice.jpg 🍶",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 9,
+    "name": "موخيتو كلاسيك",
+    "category": "مشروبات باردة",
+    "price": 45,
+    "image": "https://nashmi.restaurant/assets/menu/Classic%20Mojito.png",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 10,
+    "name": "ليكريك ليمون",
+    "category": "مشروبات باردة",
+    "price": 45,
+    "image": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/lychee_lemonade.jpg",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 11,
+    "name": "موخيتو بلو بيري",
+    "category": "مشروبات باردة",
+    "price": 45,
+    "image": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/blueberry_mojito.jpg",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 12,
+    "name": "شيري كولا",
+    "category": "مشروبات باردة",
+    "price": 45,
+    "image": "https://www.ingredion.com/sa/es-co/categorias/bebidas/media_17fb531a4aa1233c0201cd2014e8e9ba4017a793a.jpg?format=jpg&optimize=medium&width=750 🍒",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 13,
+    "name": "بيبسي",
+    "category": "مشروبات باردة",
+    "price": 20,
+    "image": "https://a.allegroimg.com/original/11213c/004bf56b4f2984ec1fa3f616241a/Pepsi-Napoj-Gazowany-Orzezwiajacy-Klasyczny-Smak-Butelka-Oryginalny-500ml-Kod-producenta-3800747835722",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 14,
+    "name": "موخيتو باشون",
+    "category": "مشروبات باردة",
+    "price": 45,
+    "image": "https://flavza.com/assets/images/1771174970471-1mxipylg.webp",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 15,
+    "name": "شاي",
+    "category": "مشروبات ساخنة",
+    "price": 15,
+    "image": "https://tearebellion.com/cdn/shop/files/Sakare_Specialty_Black_Tea_Tea_Rebellion.png?v=1774192327&width=533",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 16,
+    "name": "شاي أخضر",
+    "category": "مشروبات ساخنة",
+    "price": 20,
+    "image": "https://naturalfoodseries.com/wp-content/uploads/2017/11/Green-Tea.jpg",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 17,
+    "name": "هوت شوكليت",
+    "category": "مشروبات ساخنة",
+    "price": 40,
+    "image": "https://d1w7312wesee68.cloudfront.net/9l-LBt9_hCFm_Qjqx8y6s3G2mPGboxlN9J452k0sc60/resize%3Afit%3A720%3A720/plain/s3%3A/toasttab/menu_service/restaurants/89bf67b3-328f-456b-8ef3-cb3e0599f2c3/MenuItem/f7388701-a3e5-4250-80bc-c16e4b331fc1.png",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 18,
+    "name": "أعشاب",
+    "category": "مشروبات ساخنة",
+    "price": 30,
+    "image": "https://radioclub.ua/upload/editor/00/2023/89/1e/658ea49139901_verhnee_chay.jpg",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 19,
+    "name": "نعناع",
+    "category": "مشروبات ساخنة",
+    "price": 20,
+    "image": "https://zakrasou.cz/storage/app/uploads/public/685/48a/68c/20250619235244-matovy-caj_984_0_0.webp",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 20,
+    "name": "ينسون",
+    "category": "مشروبات ساخنة",
+    "price": 20,
+    "image": "https://cdnimg.webstaurantstore.com/images/products/large/694421/2403001.jpg",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 21,
+    "name": "نسكافيه",
+    "category": "مشروبات ساخنة",
+    "price": 30,
+    "image": "https://www.nescafe.com/ph/sites/default/files/2024-11/latte-desktop%201.jpg",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 22,
+    "category": "مشروبات ساخنة",
+    "name": "كابتشينو",
+    "price": 35,
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 23,
+    "category": "مشروبات ساخنة",
+    "name": "قهوة تركي",
+    "price": 25,
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 24,
+    "category": "مشروبات ساخنة",
+    "name": "قهوة فرنساوي",
+    "price": 35,
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 25,
+    "category": "مشروبات ساخنة",
+    "name": "ليمون ساخن",
+    "price": 20,
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 26,
+    "name": "نسكافيه بلاك",
+    "category": "مشروبات ساخنة",
+    "price": 20,
+    "image": "https://coffeewalla.com/cdn/shop/articles/out-0_8c776e81-6b5a-496a-9752-15471b780ba1.png?v=1776696901&width=1100 ☕",
+    "customImage": true,
+    "description": ""
+  },
+  {
+    "id": 27,
+    "category": "مشروبات ساخنة",
+    "name": "قهوة ترك محوج",
+    "price": 30,
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 28,
+    "category": "ميلك شيك",
+    "name": "ميلك شيك فانيليا",
+    "price": 45,
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 29,
+    "category": "ميلك شيك",
+    "name": "ميلك شيك مانجو",
+    "price": 55,
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 30,
+    "category": "ميلك شيك",
+    "name": "ميلك شيك شوكليت",
+    "price": 55,
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 31,
+    "category": "ميلك شيك",
+    "name": "ميلك شيك فراولة",
+    "price": 55,
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 32,
+    "category": "ميلك شيك",
+    "name": "ميلك شيك بلو بيري",
+    "price": 55,
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 33,
+    "category": "ميلك شيك",
+    "name": "ميلك شيك نوتيلا",
+    "price": 55,
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 34,
+    "category": "ميلك شيك",
+    "name": "ميلك شيك أوريو",
+    "price": 60,
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 35,
+    "category": "ميلك شيك",
+    "name": "ميلك شيك لوتس",
+    "price": 60,
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 36,
+    "category": "توست",
+    "name": "توست مكس جبن",
+    "price": 20,
+    "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 37,
+    "category": "توست",
+    "name": "توست كيري رومي",
+    "price": 18,
+    "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 38,
+    "category": "توست",
+    "name": "توست كيري بسطرمة",
+    "price": 15,
+    "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 39,
+    "category": "توست",
+    "name": "توست كيري شيدر",
+    "price": 15,
+    "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 40,
+    "category": "توست",
+    "name": "توست كيري",
+    "price": 15,
+    "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 41,
+    "category": "سندوتشات حلو",
+    "name": "قشطة نوتيلا",
+    "price": 20,
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 42,
+    "category": "سندوتشات حلو",
+    "name": "قشطة نوتيلا مكسرات",
+    "price": 25,
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 43,
+    "name": "نوتيلا أوريو",
+    "category": "سندوتشات حلو",
+    "price": 22,
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 44,
+    "category": "سندوتشات حلو",
+    "name": "قشطة لوتس",
+    "price": 17,
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 45,
+    "category": "سندوتشات حلو",
+    "name": "حلاوة قشطة",
+    "price": 13,
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 46,
+    "category": "سندوتشات حلو",
+    "name": "قشطة عسل",
+    "price": 17,
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 47,
+    "category": "سندوتشات حلو",
+    "name": "قشطة مربى",
+    "price": 15,
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 48,
+    "category": "سندوتشات حلو",
+    "name": "بلاك آند وايت",
+    "price": 17,
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 49,
+    "category": "صواريخ",
+    "name": "صاروخ كيري",
+    "price": 13,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 50,
+    "category": "صواريخ",
+    "name": "صاروخ كيري بسطرمة",
+    "price": 0,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 51,
+    "category": "صواريخ",
+    "name": "صاروخ كيري رومي",
+    "price": 15,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 52,
+    "category": "صواريخ",
+    "name": "صاروخ كيري شيدر",
+    "price": 13,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 53,
+    "category": "صواريخ",
+    "name": "صاروخ فيتا وزيتون",
+    "price": 13,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 54,
+    "category": "طباعة",
+    "name": "تصوير ورق",
+    "price": 2,
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 55,
+    "category": "طباعة",
+    "name": "طباعة ورق",
+    "price": 5,
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 56,
+    "category": "كرواسون حادق",
+    "name": "كرواسون ساده",
+    "price": 15,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 57,
+    "category": "كرواسون حادق",
+    "name": "كرواسون كيري",
+    "price": 30,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 58,
+    "category": "كرواسون حادق",
+    "name": "كرواسون رومي",
+    "price": 40,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 59,
+    "category": "كرواسون حادق",
+    "name": "كرواسون مكس جبن",
+    "price": 45,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 60,
+    "category": "كرواسون حادق",
+    "name": "كرواسون فيتا وزيتون",
+    "price": 30,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 61,
+    "category": "كرواسون حادق",
+    "name": "كرواسون شيدر",
+    "price": 30,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 62,
+    "category": "كرواسون حادق",
+    "name": "كرواسون كيري عسل",
+    "price": 0,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 63,
+    "category": "كرواسون حادق",
+    "name": "كرواسون كيري بسطرمة",
+    "price": 0,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 64,
+    "category": "كرواسون حلو",
+    "name": "كرواسون نوتيلا",
+    "price": 45,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 65,
+    "category": "كرواسون حلو",
+    "name": "كرواسون نوتيلا أوريو",
+    "price": 50,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 66,
+    "category": "كرواسون حلو",
+    "name": "كرواسون لوتس",
+    "price": 40,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 67,
+    "category": "كرواسون حلو",
+    "name": "كرواسون عسل وسكر",
+    "price": 35,
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 68,
+    "category": "كوكيز",
+    "name": "كوكيز كيندر",
+    "price": 50,
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 69,
+    "category": "كوكيز",
+    "name": "كوكيز كوكي",
+    "price": 50,
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 70,
+    "category": "كوكيز",
+    "name": "كوكيز ريد فيلفيت",
+    "price": 50,
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  },
+  {
+    "id": 71,
+    "category": "كوكيز",
+    "name": "كوكيز دابل شوكليت",
+    "price": 50,
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=700&auto=format&fit=crop&q=80",
+    "description": ""
+  }
+]
