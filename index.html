@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bakery Station - منيو</title>
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --card: #ffffff;
+      --text: #221c18;
+      --muted: #6e6259;
+      --accent: #b85d19;
+      --accent-soft: #f6e7da;
+      --border: #ece3d8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: 40px;
+    }
+    header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 16px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header h1 { font-size: 1.5rem; color: var(--accent); margin-bottom: 12px; }
+    .cats {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scrollbar-width: none;
+    }
+    .cats::-webkit-scrollbar { display: none; }
+    .cat-btn {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: 0.2s;
+    }
+    .cat-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .container { max-width: 900px; margin: 20px auto 0; padding: 0 14px; }
+    .section-title {
+      font-size: 1.15rem;
+      margin: 22px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--accent-soft);
+      color: var(--text);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      gap: 12px;
+      padding: 10px;
+      align-items: center;
+    }
+    .item img {
+      width: 74px;
+      height: 74px;
+      object-fit: cover;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      flex-shrink: 0;
+    }
+    .info { flex: 1; min-width: 0; }
+    .name { font-weight: 700; font-size: 0.98rem; margin-bottom: 4px; }
+    .desc { font-size: 0.82rem; color: var(--muted); margin-bottom: 6px; }
+    .price {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 2px 10px;
+      border-radius: 8px;
+    }
+    .status { text-align: center; padding: 40px 16px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bakery Station</h1>
+    <div class="cats" id="categories"></div>
+  </header>
+
+  <main class="container" id="menu">
+    <div class="status">جاري تحميل المنيو...</div>
+  </main>
+
+  <script>
+    const MENU_URL = "./bakery_station_menu_backup.json";
+    const FALLBACK_IMG = "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&auto=format&fit=crop&q=80";
+
+    let allItems = [];
+    let activeCategory = "الكل";
+
+    function cleanImageUrl(url) {
+      if (!url || typeof url !== "string") return FALLBACK_IMG;
+      const cleaned = url.trim().split(/\s+/)[0].replace(/[\u2060]/g, "");
+      return cleaned || FALLBACK_IMG;
+    }
+
+    function renderCategories() {
+      const catsEl = document.getElementById("categories");
+      const uniqueCats = ["الكل", ...new Set(allItems.map(i => i.category).filter(Boolean))];
+      catsEl.innerHTML = uniqueCats.map(cat => `
+        <button class="cat-btn ${cat === activeCategory ? "active" : ""}" data-cat="${cat}">
+          ${cat}
+        </button>
+      `).join("");
+
+      catsEl.querySelectorAll(".cat-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeCategory = btn.dataset.cat;
+          renderCategories();
+          renderMenu();
+        });
+      });
+    }
+
+    function renderMenu() {
+      const menuEl = document.getElementById("menu");
+      const filtered = activeCategory === "الكل"
+        ? allItems
+        : allItems.filter(i => i.category === activeCategory);
+
+      if (!filtered.length) {
+        menuEl.innerHTML = `<div class="status">لا توجد أصناف في هذا القسم حالياً.</div>`;
+        return;
+      }
+
+      const grouped = filtered.reduce((acc, item) => {
+        const cat = item.category || "أصناف متنوعة";
+        if (!acc[cat]) acc[cat] = [];
+        acc[cat].push(item);
+        return acc;
+      }, {});
+
+      menuEl.innerHTML = Object.entries(grouped).map(([cat, items]) => `
+        <section>
+          <h2 class="section-title">${cat}</h2>
+          <div class="grid">
+            ${items.map(item => {
+              const priceText = item.price && Number(item.price) > 0
+                ? `${item.price} ج.م`
+                : "قريباً / اسأل الكاشير";
+              return `
+                <article class="item">
+                  <img src="${cleanImageUrl(item.image)}" alt="${item.name || ""}" loading="lazy" onerror="this.onerror=null;this.src='${FALLBACK_IMG}';" />
+                  <div class="info">
+                    <div class="name">${item.name || ""}</div>
+                    ${item.description ? `<div class="desc">${item.description}</div>` : ""}
+                    <span class="price">${priceText}</span>
+                  </div>
+                </article>
+              `;
+            }).join("")}
+          </div>
+        </section>
+      `).join("");
+    }
+
+    async function init() {
+      try {
+        const res = await fetch(`${MENU_URL}?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error("فشل تحميل ملف المنيو");
+        const data = await res.json();
+        allItems = Array.isArray(data) ? data : [];
+        renderCategories();
+        renderMenu();
+      } catch (err) {
+        document.getElementById("menu").innerHTML =
+          `<div class="status">تعذر تحميل المنيو حالياً، يرجى المحاولة مرة أخرى.</div>`;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
